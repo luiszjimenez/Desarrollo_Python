@@ -1,0 +1,37 @@
+1.-Entender como funciona la Programación Orientada a Objetos (POO)
+-Eficiciencioa temporal y espacial de algoritmos
+-Entender como y porque graficar
+-Aprender a resolver problemas de busqueda y organización
+
+"Tipos de Datos Abstractos" 
+Formas de Interacción
+    -Creación
+    -Manipulación
+    -Destrucción
+Ventajas 
+    -Descomposición
+    -Abstracción
+    -Encapasulación
+
+--------------------
+2.-Instancias
+
+-Los atributos permiten
+    -Representar Daots
+    -Procedimientos
+    -Mecanidmos para esconder representación interna
+-Se accde a los atributos con la notación de punto .
+-Atributos privados inicializando con _
+
+------------
+3.- Descomposición
+    -Convertir un problema en problemas mas pequeños
+    -Las clases permiten crear mayores abstracciónes, en forma de componenetes
+    -Cada clase se encarga de una parte del problema y este es mas facil de mantener
+    
+------------
+
+4.- Abstracción 
+    -Enfocarnos en la información relevante
+    -Separar información central, de los detalles
+    -Usar variables y metodos
